@@ -10,7 +10,7 @@ function App() {
 useEffect(() => {
   const savedUser = localStorage.getItem("user");
   if (savedUser) {
-    setUser(savedUser);   // ✅ simple string
+    setUser(savedUser);   
   }
 }, []);
 
