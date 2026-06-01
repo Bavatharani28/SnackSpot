@@ -13,7 +13,7 @@ public class AuthController {
     @Autowired
     private UserRepository repo;
 
-    // ✅ Register API
+    
     @PostMapping("/register")
     public String register(@RequestBody User user){
 
